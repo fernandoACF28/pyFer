@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: pyFer
+Version: 0.1
+Summary: this is a package with util functions
+Home-page: https://github.com/fernandoACF28/pyFer
+Author: Fernando Fernandes
+Author-email: fernando.allysson@usp.br
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Requires-Dist: polars
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: tqdm
+Requires-Dist: ipywidgets
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: summary
