@@ -5,7 +5,6 @@ import rioxarray as rxr
 from pyproj import CRS, Transformer
 from datetime import datetime, timedelta
 from concurrent.futures import ProcessPoolExecutor, as_completed
-
 BITMASKS = {
     "Cloud Mask": {
         "bit_offset": 0,
