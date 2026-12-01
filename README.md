@@ -25,3 +25,8 @@ for the libraries gdal and libgdal-hdf4 you need install using conda.
 conda install -c conda-forge rioxarray libgdal-hdf4 
 ```
 
+Install library
+```
+uv pip install git+https://github.com/fernandoACF28/pyFer.git
+
+```
