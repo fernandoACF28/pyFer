@@ -22,7 +22,7 @@ uv pip install tqdm earthaccess seaborn pyarrow fastparquet polars ipykernel h5p
 ```
 for the libraries gdal and libgdal-hdf4 you need install using conda.
 ``` bash 
-conda install -c conda-forge rioxarray libgdal-hdf4 
+conda install -c conda-forge --override-channels --force-reinstall rioxarray libgdal-hdf4
 ```
 
 Install library
